@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR6t0004/T/v1
+canonical_location: https://kanripo.org/bkk/KR6t0004/T/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 1, filename: KR6t0004_001-T.yaml, hash: 'sha256:2b094691b75e26345c5b0b39736047eeb3534579cde0b33013825964bc0f4ccd'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6t0004_001-T.markers.yaml, hash: 'sha256:c7dee2a014fbb109576ac031b1ec4a1eb3558ac13cbccceb7d55e92981966690'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: ''
+    span:
+    - body
+    - 0
+    - 2038
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6t0004_T_001-0839a17.h.1
+    span:
+    - body
+    - 0
+    - 2038
+  label: 三論宗初心初學鈔
+  type: section
+  level: 2
+metadata:
+  title: 三論宗初心初學鈔
+  identifiers:
+    krp: KR6t0004
+    canon: T
+    vol: '70'
+    'no': '2308'
+  tags:
+    kr-categories: KR6t
+  source:
+    repository: tls-texts
+    path: data/tls/KR6t0004.xml
+  edition:
+    short: T
+hash: sha256:52213723f13e9e8bdd935a56f7fbfd251ad7a174b027426da7163b2471e0213a
